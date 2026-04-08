@@ -5,9 +5,9 @@ import 'package:animate_do/animate_do.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:jwt_decoder/jwt_decoder.dart';
-import 'package:bridge_assist/controllers/splash_screen_controller.dart';
-import 'package:bridge_assist/views/screens/home_screen.dart';
-import 'package:bridge_assist/views/screens/login/login_screen.dart';
+import 'package:blink_solution/controllers/splash_screen_controller.dart';
+import 'package:blink_solution/views/screens/home_screen.dart';
+import 'package:blink_solution/views/screens/login/login_screen.dart';
 
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -49,10 +49,7 @@ class _SplashScreenState extends State<SplashScreen> {
                 duration: const Duration(milliseconds: 2000),
                 child: Center(
                   child: Center(
-                    child: Image.asset(
-                      "assets/images/logobrige.png",
-                      height: 80,
-                    ),
+                    child: Image.asset("assets/images/logo.png", height: 80),
                   ),
                 ),
               ),

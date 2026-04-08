@@ -1,6 +1,6 @@
-import 'package:bridge_assist/controllers/profile_controller.dart';
-import 'package:bridge_assist/utils/Constants.dart';
-import 'package:bridge_assist/views/widgets/profile_menu.dart';
+import 'package:blink_solution/controllers/profile_controller.dart';
+import 'package:blink_solution/utils/Constants.dart';
+import 'package:blink_solution/views/widgets/profile_menu.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 

@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:get/get.dart';
-import 'package:bridge_assist/utils/constants.dart';
+import 'package:blink_solution/utils/constants.dart';
 
 waitingDialogue() {
   Get.dialog(

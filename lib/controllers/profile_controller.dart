@@ -1,10 +1,10 @@
 import 'dart:convert';
 import 'dart:typed_data';
 
-import 'package:bridge_assist/models/user.dart';
-import 'package:bridge_assist/utils/app_functions.dart';
-import 'package:bridge_assist/views/screens/login/login_screen.dart';
-import 'package:bridge_assist/views/widgets/dialogue_confirmation.dart';
+import 'package:blink_solution/models/user.dart';
+import 'package:blink_solution/utils/app_functions.dart';
+import 'package:blink_solution/views/screens/login/login_screen.dart';
+import 'package:blink_solution/views/widgets/dialogue_confirmation.dart';
 import 'package:get/get.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:shared_preferences/shared_preferences.dart';

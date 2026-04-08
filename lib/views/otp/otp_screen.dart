@@ -1,6 +1,6 @@
-import 'package:bridge_assist/controllers/otp_controller.dart';
-import 'package:bridge_assist/utils/constants.dart';
-import 'package:bridge_assist/views/widgets/Copyright_bar.dart';
+import 'package:blink_solution/controllers/otp_controller.dart';
+import 'package:blink_solution/utils/constants.dart';
+import 'package:blink_solution/views/widgets/Copyright_bar.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/widgets.dart';
 import 'package:get/get.dart';

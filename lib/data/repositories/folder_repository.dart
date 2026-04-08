@@ -1,6 +1,6 @@
 import 'dart:convert';
 
-import 'package:bridge_assist/data/apis/folder_api.dart';
+import 'package:blink_solution/data/apis/folder_api.dart';
 
 class FolderRepository {
   final FolderApi _api;

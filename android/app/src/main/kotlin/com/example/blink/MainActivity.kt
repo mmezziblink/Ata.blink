@@ -1,4 +1,4 @@
-package com.blink.bridge.assist
+package com.blink.blink.solution
 
 import io.flutter.embedding.android.FlutterActivity
 

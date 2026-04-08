@@ -3,11 +3,11 @@ import 'dart:convert';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:jwt_decoder/jwt_decoder.dart';
-import 'package:bridge_assist/data/repositories/authentification_repository.dart';
-import 'package:bridge_assist/models/user.dart';
-import 'package:bridge_assist/utils/constants.dart';
-import 'package:bridge_assist/utils/storage_utility.dart';
-import 'package:bridge_assist/views/screens/login/login_screen.dart';
+import 'package:blink_solution/data/repositories/authentification_repository.dart';
+import 'package:blink_solution/models/user.dart';
+import 'package:blink_solution/utils/constants.dart';
+import 'package:blink_solution/utils/storage_utility.dart';
+import 'package:blink_solution/views/screens/login/login_screen.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 class AppFunction {

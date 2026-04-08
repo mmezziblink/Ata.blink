@@ -1,5 +1,5 @@
-import 'package:bridge_assist/controllers/folder_controller.dart';
-import 'package:bridge_assist/utils/constants.dart';
+import 'package:blink_solution/controllers/folder_controller.dart';
+import 'package:blink_solution/utils/constants.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:get/get_connect/http/src/utils/utils.dart';

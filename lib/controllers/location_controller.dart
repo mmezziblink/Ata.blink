@@ -1,4 +1,4 @@
-import 'package:bridge_assist/utils/osmmap.dart';
+import 'package:blink_solution/utils/osmmap.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_map/flutter_map.dart';
 import 'package:geocoding/geocoding.dart';

@@ -1,15 +1,15 @@
 import 'dart:async';
 import 'dart:convert';
 
-import 'package:bridge_assist/data/repositories/authentification_repository.dart';
-import 'package:bridge_assist/data/repositories/otp_repository.dart';
-import 'package:bridge_assist/utils/constants.dart';
-import 'package:bridge_assist/views/screens/login/change_password.dart';
-import 'package:bridge_assist/views/screens/home_screen.dart';
+import 'package:blink_solution/data/repositories/authentification_repository.dart';
+import 'package:blink_solution/data/repositories/otp_repository.dart';
+import 'package:blink_solution/utils/constants.dart';
+import 'package:blink_solution/views/screens/login/change_password.dart';
+import 'package:blink_solution/views/screens/home_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
-import 'package:bridge_assist/utils/encryption.dart';
+import 'package:blink_solution/utils/encryption.dart';
 
 import 'package:shared_preferences/shared_preferences.dart';
 

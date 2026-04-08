@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:get/utils.dart';
-import 'package:bridge_assist/utils/constants.dart';
+import 'package:blink_solution/utils/constants.dart';
 
 class DialogueConfirmation extends StatelessWidget {
   const DialogueConfirmation({

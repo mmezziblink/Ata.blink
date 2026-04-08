@@ -1,7 +1,7 @@
 import 'dart:convert';
 
-import 'package:bridge_assist/data/apis/authentication_api.dart';
-import 'package:bridge_assist/models/user.dart';
+import 'package:blink_solution/data/apis/authentication_api.dart';
+import 'package:blink_solution/models/user.dart';
 
 class AuthenticationRepository {
   final AuthenticationApi _api;

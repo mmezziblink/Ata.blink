@@ -1,4 +1,4 @@
-import 'package:bridge_assist/utils/Constants.dart';
+import 'package:blink_solution/utils/Constants.dart';
 import 'package:flutter/material.dart';
 
 class CopyrightBar extends StatelessWidget {

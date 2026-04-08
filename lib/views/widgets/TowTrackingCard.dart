@@ -1,8 +1,8 @@
-import 'package:bridge_assist/controllers/folder_controller.dart';
-import 'package:bridge_assist/utils/constants.dart';
-import 'package:bridge_assist/views/widgets/AnimatedDottedRoad.dart';
-import 'package:bridge_assist/views/widgets/DottedRoadPainter.dart';
-import 'package:bridge_assist/views/widgets/MapBackgroudPainter.dart';
+import 'package:blink_solution/controllers/folder_controller.dart';
+import 'package:blink_solution/utils/constants.dart';
+import 'package:blink_solution/views/widgets/AnimatedDottedRoad.dart';
+import 'package:blink_solution/views/widgets/DottedRoadPainter.dart';
+import 'package:blink_solution/views/widgets/MapBackgroudPainter.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:material_symbols_icons/symbols.dart';

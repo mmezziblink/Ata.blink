@@ -1,7 +1,7 @@
 import 'dart:convert';
 
-import 'package:bridge_assist/data/apis/folder_api.dart';
-import 'package:bridge_assist/data/apis/setup_api.dart';
+import 'package:blink_solution/data/apis/folder_api.dart';
+import 'package:blink_solution/data/apis/setup_api.dart';
 
 class SetupRepository {
   final SetupApi _api;

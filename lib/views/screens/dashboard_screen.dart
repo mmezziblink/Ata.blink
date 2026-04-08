@@ -1,11 +1,11 @@
-import 'package:bridge_assist/controllers/folder_controller.dart';
-import 'package:bridge_assist/controllers/navigation_controller.dart';
-import 'package:bridge_assist/utils/constants.dart';
-import 'package:bridge_assist/views/screens/folder/add_folder.dart';
-import 'package:bridge_assist/views/screens/folder/folders_screen.dart';
-import 'package:bridge_assist/views/screens/folder/tracking_screen.dart';
-import 'package:bridge_assist/views/screens/ocr_screen.dart';
-import 'package:bridge_assist/views/widgets/CallButton.dart';
+import 'package:blink_solution/controllers/folder_controller.dart';
+import 'package:blink_solution/controllers/navigation_controller.dart';
+import 'package:blink_solution/utils/constants.dart';
+import 'package:blink_solution/views/screens/folder/add_folder.dart';
+import 'package:blink_solution/views/screens/folder/folders_screen.dart';
+import 'package:blink_solution/views/screens/folder/tracking_screen.dart';
+import 'package:blink_solution/views/screens/ocr_screen.dart';
+import 'package:blink_solution/views/widgets/CallButton.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 

@@ -3,7 +3,7 @@ import 'dart:isolate';
 import 'dart:io';
 import 'dart:ui';
 
-import 'package:bridge_assist/utils/my_http_overrides.dart';
+import 'package:blink_solution/utils/my_http_overrides.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
@@ -13,10 +13,10 @@ import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:get/get.dart';
 import 'package:hive_flutter/hive_flutter.dart';
 
-import 'package:bridge_assist/utils/constants.dart';
-import 'package:bridge_assist/utils/languages.dart';
+import 'package:blink_solution/utils/constants.dart';
+import 'package:blink_solution/utils/languages.dart';
 
-import 'package:bridge_assist/views/screens/splash_screen.dart';
+import 'package:blink_solution/views/screens/splash_screen.dart';
 import 'package:permission_handler/permission_handler.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:upgrader/upgrader.dart';

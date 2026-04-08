@@ -1,8 +1,8 @@
 import 'dart:convert';
 
-import 'package:bridge_assist/models/user.dart';
-import 'package:bridge_assist/utils/storage_utility.dart';
-import 'package:bridge_assist/utils/urls.dart';
+import 'package:blink_solution/models/user.dart';
+import 'package:blink_solution/utils/storage_utility.dart';
+import 'package:blink_solution/utils/urls.dart';
 import 'package:http/http.dart' as http;
 import 'package:shared_preferences/shared_preferences.dart';
 

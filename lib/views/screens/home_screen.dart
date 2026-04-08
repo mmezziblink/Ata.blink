@@ -1,16 +1,16 @@
 import 'dart:io';
 
-import 'package:bridge_assist/controllers/folder_controller.dart';
-import 'package:bridge_assist/controllers/home_controller.dart';
-import 'package:bridge_assist/utils/constants.dart';
-import 'package:bridge_assist/views/screens/dashboard_screen.dart';
-import 'package:bridge_assist/views/screens/folder/folders_screen.dart';
-import 'package:bridge_assist/views/screens/profile_screen.dart';
+import 'package:blink_solution/controllers/folder_controller.dart';
+import 'package:blink_solution/controllers/home_controller.dart';
+import 'package:blink_solution/utils/constants.dart';
+import 'package:blink_solution/views/screens/dashboard_screen.dart';
+import 'package:blink_solution/views/screens/folder/folders_screen.dart';
+import 'package:blink_solution/views/screens/profile_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:bridge_assist/controllers/navigation_controller.dart';
+import 'package:blink_solution/controllers/navigation_controller.dart';
 
-import 'package:bridge_assist/views/screens/settings_screen.dart';
+import 'package:blink_solution/views/screens/settings_screen.dart';
 
 class HomeScreen extends StatelessWidget {
   HomeScreen({super.key});
@@ -60,7 +60,7 @@ class HomeScreen extends StatelessWidget {
               }
 
               // Sinon, afficher le logo par défaut (placeholder)
-              return Image.asset('assets/images/logobrige.png', height: 30);
+              return Image.asset('assets/images/logo.png', height: 30);
             }),
             /*
             actions: [

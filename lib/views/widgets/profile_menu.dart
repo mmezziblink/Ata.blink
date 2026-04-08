@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
-import 'package:bridge_assist/utils/constants.dart';
+import 'package:blink_solution/utils/constants.dart';
 
 class ProfileMenu extends StatelessWidget {
   const ProfileMenu({

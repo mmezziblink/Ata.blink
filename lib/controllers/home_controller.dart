@@ -1,6 +1,6 @@
 import 'dart:typed_data';
 
-import 'package:bridge_assist/data/repositories/setup_repository.dart';
+import 'package:blink_solution/data/repositories/setup_repository.dart';
 
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';

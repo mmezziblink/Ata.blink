@@ -1,9 +1,9 @@
-import 'package:bridge_assist/controllers/folder_controller.dart';
-import 'package:bridge_assist/controllers/home_controller.dart';
-import 'package:bridge_assist/utils/Constants.dart';
-import 'package:bridge_assist/views/widgets/Copyright_bar.dart';
+import 'package:blink_solution/controllers/folder_controller.dart';
+import 'package:blink_solution/controllers/home_controller.dart';
+import 'package:blink_solution/utils/Constants.dart';
+import 'package:blink_solution/views/widgets/Copyright_bar.dart';
 
-import 'package:bridge_assist/views/widgets/TowTrackingCard.dart';
+import 'package:blink_solution/views/widgets/TowTrackingCard.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
@@ -38,7 +38,7 @@ class TrackingScreen extends StatelessWidget {
           }
 
           // Sinon, afficher le logo par défaut (placeholder)
-          return Image.asset('assets/images/logobrige.png', height: 30);
+          return Image.asset('assets/images/logo.png', height: 30);
         }),
       ),
 

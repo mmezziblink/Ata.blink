@@ -1,6 +1,6 @@
 // si tu as déjà un modèle Company
 
-import 'package:bridge_assist/models/company.dart';
+import 'package:blink_solution/models/company.dart';
 
 class Contract {
   final String? contratReference;

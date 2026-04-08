@@ -1,8 +1,8 @@
 import 'dart:math';
 
-import 'package:bridge_assist/controllers/home_controller.dart';
-import 'package:bridge_assist/controllers/location_controller.dart';
-import 'package:bridge_assist/utils/Constants.dart';
+import 'package:blink_solution/controllers/home_controller.dart';
+import 'package:blink_solution/controllers/location_controller.dart';
+import 'package:blink_solution/utils/Constants.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_map/flutter_map.dart';
 import 'package:flutter_map_dragmarker/flutter_map_dragmarker.dart';
@@ -40,7 +40,7 @@ class OSMMapPage extends StatelessWidget {
           }
 
           // Sinon, afficher le logo par défaut (placeholder)
-          return Image.asset('assets/images/logobrige.png', height: 30);
+          return Image.asset('assets/images/logo.png', height: 30);
         }),
       ),
 

@@ -1,7 +1,7 @@
-import 'package:bridge_assist/controllers/login_controller.dart';
-import 'package:bridge_assist/utils/Constants.dart';
-import 'package:bridge_assist/views/screens/login/register_screen.dart';
-import 'package:bridge_assist/views/widgets/Copyright_bar.dart';
+import 'package:blink_solution/controllers/login_controller.dart';
+import 'package:blink_solution/utils/Constants.dart';
+import 'package:blink_solution/views/screens/login/register_screen.dart';
+import 'package:blink_solution/views/widgets/Copyright_bar.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
@@ -35,7 +35,7 @@ class ResetPasswordScreen extends StatelessWidget {
                   width: 140,
                   height: 70,
 
-                  child: Image.asset('assets/images/logobrige.png'),
+                  child: Image.asset('assets/images/logo.png'),
                 ),
 
                 const SizedBox(height: 10),

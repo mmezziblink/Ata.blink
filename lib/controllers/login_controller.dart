@@ -2,16 +2,16 @@ import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
 
-import 'package:bridge_assist/models/company.dart';
-import 'package:bridge_assist/views/screens/login/login_screen.dart';
-import 'package:bridge_assist/views/otp/otp_password.dart';
-import 'package:bridge_assist/views/otp/otp_screen.dart';
+import 'package:blink_solution/models/company.dart';
+import 'package:blink_solution/views/screens/login/login_screen.dart';
+import 'package:blink_solution/views/otp/otp_password.dart';
+import 'package:blink_solution/views/otp/otp_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
-import 'package:bridge_assist/data/repositories/authentification_repository.dart';
+import 'package:blink_solution/data/repositories/authentification_repository.dart';
 
-import 'package:bridge_assist/views/screens/home_screen.dart';
+import 'package:blink_solution/views/screens/home_screen.dart';
 import 'package:get/get_connect/http/src/utils/utils.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 

@@ -1,4 +1,4 @@
-import 'package:bridge_assist/data/apis/otp_api.dart';
+import 'package:blink_solution/data/apis/otp_api.dart';
 
 class OtpRepository {
   final OtpApi _api;
